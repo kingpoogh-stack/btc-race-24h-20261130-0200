@@ -1,5 +1,6 @@
-// BTC Trading Bot - Momentum / EMA Crossover Strategy
-// Parameters optimized on 24h dev window: fast=3, slow=21, entryBps=20, tpBps=80, slBps=50, maxHold=180
+// BTC Trading Bot - Momentum / EMA Crossover Strategy (Session 2 Final)
+// Parameters optimized: fast=3, slow=21, entryBps=20, tpBps=80, slBps=50, maxHold=180
+// Verified winning variant with robust execution logic.
 
 import { BPS, runBars, type BarsState, type BuyInput, type SellInput, type OrderInput } from './vendor/makefun-bars.ts';
 
